@@ -1,9 +1,13 @@
 /**
- * The canonical production origin. Everything else — preview deploys, local
- * dev — resolves to wherever it is actually running, so canonical and OG URLs
- * point at the deployment you are looking at instead of at production.
+ * The canonical production origin. This is the www host because that is what
+ * Vercel serves — the bare apex 301-redirects to it, and a canonical URL
+ * should name the page that actually responds, not one that redirects.
+ *
+ * Everything else — preview deploys, local dev — resolves to wherever it is
+ * actually running, so canonical and OG URLs point at the deployment you are
+ * looking at instead of at production.
  */
-const PRODUCTION_URL = "https://bidawash.com";
+const PRODUCTION_URL = "https://www.bidawash.com";
 
 function resolveSiteUrl(): string {
   // An explicit value always wins. Set NEXT_PUBLIC_SITE_URL in Vercel (or
