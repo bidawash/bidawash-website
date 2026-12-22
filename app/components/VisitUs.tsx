@@ -2,8 +2,8 @@ import { BRANCH, HOURS } from "../lib/business";
 
 export default function VisitUs() {
   return (
-    <section id="visit" className="scroll-mt-20 border-t border-ink-line bg-ink-soft py-20 sm:py-28">
-      <div className="mx-auto grid max-w-6xl gap-12 px-5 sm:px-8 lg:grid-cols-2 lg:gap-16">
+    <section id="visit" className="scroll-mt-28 sm:scroll-mt-20 border-t border-ink-line bg-ink-soft py-14 sm:py-20 lg:py-28">
+      <div className="mx-auto grid max-w-6xl gap-10 px-5 sm:px-8 md:grid-cols-2 md:gap-10 lg:gap-16">
         <div>
           <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
             Visit us in Greenhills

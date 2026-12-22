@@ -24,7 +24,7 @@ const FEATURES = [
 
 export default function Features() {
   return (
-    <section className="bg-ink py-20 sm:py-28">
+    <section className="bg-ink py-14 sm:py-20 lg:py-28">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <h2 className="max-w-2xl text-3xl font-bold tracking-tight text-white sm:text-4xl">
           Gentle on your paint. Easy on your day.
@@ -34,7 +34,7 @@ export default function Features() {
           without ever touching it.
         </p>
 
-        <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 grid sm:mt-14 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {FEATURES.map((feature) => (
             <div
               key={feature.title}

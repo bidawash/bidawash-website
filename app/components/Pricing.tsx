@@ -14,7 +14,7 @@ export default function Pricing() {
   const manyPackages = WASH_PACKAGES.length > 2;
 
   return (
-    <section id="pricing" className="scroll-mt-20 bg-ink py-20 sm:py-28">
+    <section id="pricing" className="scroll-mt-28 sm:scroll-mt-20 bg-ink py-14 sm:py-20 lg:py-28">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
           Wash packages
@@ -27,7 +27,7 @@ export default function Pricing() {
             every card subscribes to with subgrid, so the cards line up row for
             row no matter how long any one package's copy runs. */}
         <div
-          className={`mt-14 grid gap-x-6 gap-y-6 sm:grid-cols-2 sm:grid-rows-[auto_auto_auto_1fr] ${
+          className={`mt-10 grid sm:mt-14 gap-x-6 gap-y-6 sm:grid-cols-2 sm:grid-rows-[auto_auto_auto_1fr] ${
             manyPackages ? "lg:grid-cols-3" : "max-w-3xl"
           }`}
         >

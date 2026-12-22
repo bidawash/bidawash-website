@@ -26,7 +26,7 @@ export default function Hero() {
         aria-hidden
       />
 
-      <div className="mx-auto max-w-6xl px-5 pb-20 pt-16 sm:px-8 sm:pb-28 sm:pt-24">
+      <div className="mx-auto max-w-6xl px-5 pb-14 pt-10 sm:px-8 sm:pb-24 sm:pt-20 lg:pb-28 lg:pt-24">
         <div className="max-w-3xl">
           <p className="inline-flex items-center gap-2 rounded-full border border-brand-red/40 bg-brand-red/15 px-4 py-1.5 text-sm font-semibold text-white backdrop-blur-sm">
             <span className="relative flex h-2 w-2" aria-hidden>
@@ -36,22 +36,22 @@ export default function Hero() {
             Now open in {BRANCH.area}
           </p>
 
-          <h1 className="mt-6 text-[clamp(1.35rem,5.9vw,3rem)] font-extrabold leading-[1.12] tracking-tight text-white">
+          <h1 className="mt-5 text-[clamp(1.35rem,5.9vw,3rem)] font-extrabold leading-[1.12] tracking-tight text-white">
             <span className="block">They say you can&apos;t buy time,</span>
             <span className="block text-brand-red">but with us you can.</span>
           </h1>
 
-          <p className="mt-5 text-2xl font-semibold text-white sm:text-3xl">
+          <p className="mt-4 text-2xl font-semibold text-white sm:text-3xl">
             Clean your car in just 10 minutes.
           </p>
 
-          <p className="mt-6 max-w-xl text-lg leading-8 text-zinc-200">
+          <p className="mt-5 max-w-xl text-base leading-7 text-zinc-200 sm:text-lg sm:leading-8">
             BidaWash is a touchless automated car wash. No brushes ever touch
             your paint, and our crew hand-dries every car so you leave without
             water spots.
           </p>
 
-          <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
+          <div className="mt-7 flex flex-col gap-3 sm:mt-9 sm:flex-row sm:items-center">
             <a
               href={BRANCH.mapsUrl}
               target="_blank"
@@ -66,7 +66,7 @@ export default function Hero() {
             />
           </div>
 
-          <dl className="mt-12 grid grid-cols-1 gap-x-8 gap-y-5 border-t border-white/15 pt-8 sm:grid-cols-3">
+          <dl className="mt-9 grid grid-cols-1 gap-x-8 gap-y-4 border-t border-white/15 pt-7 sm:mt-12 sm:gap-y-5 sm:pt-8 sm:grid-cols-3">
             {FACTS.map((fact) => (
               <div key={fact.label}>
                 <dt className="text-xs font-semibold uppercase tracking-wider text-zinc-400">

@@ -52,10 +52,10 @@ export default function SiteFooter({
 
   return (
     <footer className={shell}>
-      <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8">
-        <div className="flex flex-col gap-10 sm:flex-row sm:justify-between">
+      <div className="mx-auto max-w-6xl px-5 py-10 sm:px-8 sm:py-14">
+        <div className="flex flex-col gap-8 sm:flex-row sm:justify-between sm:gap-10">
           <div>
-            <Link href="/" aria-label="BidaWash home">
+            <Link href="/" aria-label="BidaWash home" className="flex min-h-11 w-fit items-center">
               <Image
                 src={dark ? "/logo_words_transparent.png" : "/logo_words_transparent.png"}
                 alt="BidaWash"
@@ -75,26 +75,26 @@ export default function SiteFooter({
             </p>
             <a
               href={`mailto:${CONTACT.email}`}
-              className={`mt-4 inline-block text-sm transition-colors ${linkHover}`}
+              className={`mt-2 inline-flex min-h-11 items-center text-sm transition-colors sm:mt-3 ${linkHover}`}
             >
               {CONTACT.email}
             </a>
           </div>
 
-          <div className="flex flex-col gap-8 sm:items-end">
+          <div className="flex flex-col gap-6 sm:gap-8 sm:items-end">
             <nav className="flex flex-wrap gap-x-6 gap-y-2 text-sm sm:justify-end">
               {LEGAL_LINKS.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`transition-colors ${linkHover}`}
+                  className={`flex min-h-11 items-center transition-colors ${linkHover}`}
                 >
                   {link.label}
                 </Link>
               ))}
             </nav>
 
-            <div className="flex items-center gap-5">
+            <div className="-mx-2.5 flex items-center gap-2">
               {SOCIAL_LINKS.map((social) => (
                 <a
                   key={social.href}
@@ -103,7 +103,7 @@ export default function SiteFooter({
                   rel="noopener noreferrer"
                   aria-label={social.label}
                   title={social.name}
-                  className={`transition-colors ${iconIdle} ${linkHover}`}
+                  className={`inline-flex h-11 w-11 items-center justify-center transition-colors ${iconIdle} ${linkHover}`}
                 >
                   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden className="h-6 w-6">
                     {social.icon}
@@ -115,7 +115,7 @@ export default function SiteFooter({
         </div>
 
         <p
-          className={`mt-12 border-t pt-6 text-xs ${
+          className={`mt-10 border-t pt-6 text-xs sm:mt-12 ${
             dark ? "border-ink-line" : "border-zinc-200"
           }`}
         >
