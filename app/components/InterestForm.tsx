@@ -20,7 +20,16 @@ const initialFormData: FormData = {
   carModels: "",
 };
 
-export default function InterestForm() {
+const DEFAULT_TRIGGER_CLASS =
+  "mt-10 inline-flex h-12 items-center justify-center rounded-full bg-white px-8 text-lg font-semibold text-zinc-900 transition-colors hover:bg-zinc-100 cursor-pointer";
+
+export default function InterestForm({
+  triggerLabel = "Get Notified",
+  triggerClassName = DEFAULT_TRIGGER_CLASS,
+}: {
+  triggerLabel?: string;
+  triggerClassName?: string;
+} = {}) {
   const [isOpen, setIsOpen] = useState(false);
   const [formData, setFormData] = useState<FormData>(initialFormData);
   const [submitted, setSubmitted] = useState(false);
@@ -102,11 +111,8 @@ export default function InterestForm() {
 
   return (
     <>
-      <button
-        onClick={() => setIsOpen(true)}
-        className="mt-10 inline-flex h-12 items-center justify-center rounded-full bg-white px-8 text-lg font-semibold text-zinc-900 transition-colors hover:bg-zinc-100 cursor-pointer"
-      >
-        Get Notified
+      <button onClick={() => setIsOpen(true)} className={triggerClassName}>
+        {triggerLabel}
       </button>
 
       <dialog

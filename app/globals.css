@@ -10,6 +10,15 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
+  /* Brand palette, taken from the BidaWash logo and Instagram creative:
+     red and blue over near-black. */
+  --color-brand-red: #e11d2e;
+  --color-brand-red-dark: #b4121f;
+  --color-brand-blue: #1565d8;
+  --color-ink: #06070b;
+  --color-ink-soft: #0e1018;
+  --color-ink-line: #1e212c;
 }
 
 @media (prefers-color-scheme: dark) {

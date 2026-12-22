@@ -1,9 +1,9 @@
 /**
  * The canonical production origin. This is the www host because that is what
- * Vercel serves — the bare apex 301-redirects to it, and a canonical URL
+ * Vercel serves. The bare apex 301-redirects to it, and a canonical URL
  * should name the page that actually responds, not one that redirects.
  *
- * Everything else — preview deploys, local dev — resolves to wherever it is
+ * Everything else (preview deploys, local dev) resolves to wherever it is
  * actually running, so canonical and OG URLs point at the deployment you are
  * looking at instead of at production.
  */
@@ -16,7 +16,7 @@ function resolveSiteUrl(): string {
   if (explicit) return explicit.replace(/\/+$/, "");
 
   // On a Vercel production deploy, VERCEL_URL is the per-deployment hostname
-  // (bidawash-abc123.vercel.app), not the custom domain — so production keeps
+  // (bidawash-abc123.vercel.app), not the custom domain, so production keeps
   // the canonical domain rather than following VERCEL_URL.
   if (process.env.VERCEL_ENV === "production") return PRODUCTION_URL;
 
@@ -42,16 +42,17 @@ export const IS_PREVIEW_DEPLOY =
 
 export const SITE_NAME = "BidaWash";
 
-export const SITE_TITLE = "BidaWash — Faster. Cleaner. Better.";
+export const SITE_TITLE =
+  "BidaWash: Touchless Car Wash in Greenhills, San Juan";
 
 export const SITE_DESCRIPTION =
-  "BidaWash is an automated car wash experience built for the modern Filipino driver. Faster. Cleaner. Better. Coming soon to Manila at select locations.";
+  "BidaWash is a touchless automated car wash in Greenhills, San Juan City. A full wash in about 10 minutes, open daily from 8 AM to 9 PM. Faster. Cleaner. Better.";
 
 const SHARE_IMAGE = {
-  url: "/landingpage1.png",
-  width: 1536,
-  height: 1024,
-  alt: "BidaWash automated car wash",
+  url: "/og-image.jpg",
+  width: 1200,
+  height: 630,
+  alt: "BidaWash touchless automated car wash in Greenhills, San Juan",
 };
 
 /**

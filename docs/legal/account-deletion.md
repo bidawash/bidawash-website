@@ -9,7 +9,7 @@ updated: September 6, 2026
 
 You can permanently delete your BidaWash account and all associated personal data at any time. This page explains both ways to do it.
 
-## Option 1 — Delete from the app (fastest)
+## Option 1: Delete from the app (fastest)
 
 1. Open the BidaWash app and sign in.
 2. Tap the **Account** tab (bottom right).
@@ -19,7 +19,7 @@ You can permanently delete your BidaWash account and all associated personal dat
 
 The deletion takes effect right away. There is nothing else you need to do.
 
-## Option 2 — Request deletion by email
+## Option 2: Request deletion by email
 
 If you cannot access the app, email us at [support@bidawash.com](mailto:support@bidawash.com) from the email address associated with your account. Use the subject line **"Delete my BidaWash account"**.
 
@@ -36,7 +36,7 @@ Encrypted backups roll off within 30 days.
 ## What may be kept
 
 - Anonymized diagnostic data (crash and performance reports) that cannot be traced back to you.
-- Financial or tax records we are legally required to keep (currently none — the app does not process payments).
+- Financial or tax records we are legally required to keep (currently none, as the app does not process payments).
 - Records of prior support communication, retained separately for security and fraud-prevention purposes.
 
 ## Questions

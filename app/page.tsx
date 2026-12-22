@@ -1,40 +1,60 @@
-import Image from "next/image";
-import InterestForm from "./components/InterestForm";
+import SiteHeader from "./components/SiteHeader";
+import Hero from "./components/Hero";
+import Features from "./components/Features";
+import HowItWorks from "./components/HowItWorks";
+import Pricing from "./components/Pricing";
+import VisitUs from "./components/VisitUs";
 import SiteFooter from "./components/SiteFooter";
+import { BRANCH, HOURS, SOCIALS } from "./lib/business";
+
+/** Helps Google show the branch, hours, and map link in local results. */
+const localBusinessJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "AutoWash",
+  name: "BidaWash",
+  description:
+    "Touchless automated car wash in Greenhills, San Juan City. A full wash in about 10 minutes.",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: BRANCH.name,
+    addressLocality: "San Juan City",
+    addressRegion: "Metro Manila",
+    addressCountry: "PH",
+  },
+  openingHoursSpecification: {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday",
+    ],
+    opens: `${String(HOURS.opensHour).padStart(2, "0")}:00`,
+    closes: `${String(HOURS.closesHour).padStart(2, "0")}:00`,
+  },
+  hasMap: BRANCH.mapsUrl,
+  sameAs: [SOCIALS.instagram, SOCIALS.facebook, SOCIALS.tiktok],
+};
 
 export default function Home() {
   return (
-    <div className="relative flex min-h-screen flex-col font-sans">
-      <Image
-        src="/landingpage1.png"
-        alt=""
-        fill
-        priority
-        className="object-cover"
+    <div className="flex min-h-screen flex-col bg-ink font-sans">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd) }}
       />
-      <div className="absolute inset-0 bg-black/10" aria-hidden />
-      <main className="relative z-10 flex flex-1 w-full max-w-xl mx-auto items-center justify-center px-6 py-16">
-        <div className="w-full rounded-2xl bg-white/5 px-8 py-12 text-center backdrop-blur-sm sm:px-12 sm:py-14">
-          <Image
-            src="/car_logo.png"
-            alt="BidaWash"
-            width={800}
-            height={400}
-            className="mx-auto h-auto w-[28rem] sm:w-[36rem]"
-          />
-          <p className="mt-4 text-2xl font-semibold text-white sm:text-3xl [text-shadow:0_1px_3px_rgba(0,0,0,0.9),0_2px_6px_rgba(0,0,0,0.6)]">
-            Faster. Cleaner. Better.
-          </p>
-          <p className="mt-6 max-w-md mx-auto text-lg font-medium leading-8 text-white [text-shadow:0_1px_3px_rgba(0,0,0,0.9),0_2px_6px_rgba(0,0,0,0.6)]">
-            An automated car wash experience built for the modern Filipino driver.
-          </p>
-          <p className="mt-4 text-base font-semibold uppercase tracking-wider text-zinc-100 [text-shadow:0_1px_3px_rgba(0,0,0,0.9),0_2px_6px_rgba(0,0,0,0.6)]">
-            Coming Soon to Manila at Select Locations.
-          </p>
-          <InterestForm />
-        </div>
+      <SiteHeader />
+      <main className="flex-1">
+        <Hero />
+        <Features />
+        <HowItWorks />
+        <Pricing />
+        <VisitUs />
       </main>
-      <SiteFooter variant="overlay" />
+      <SiteFooter variant="dark" />
     </div>
   );
 }

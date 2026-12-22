@@ -21,9 +21,9 @@ BidaWash Inc. ("BidaWash", "we", "us") operates the BidaWash mobile application 
 - **Device and diagnostic data:** anonymous crash reports, performance data, and basic device information (model, OS version) collected by our error-monitoring provider, Sentry.
 - **Service logs:** timestamps and endpoints, kept short-term for security and troubleshooting.
 
-### Location — only when you use it
+### Location, only when you use it
 
-If you tap "Sort by nearest" on the Locations tab, we ask iOS or Android for your device location so we can sort branches by distance. Your coordinates are used only on your device — they are never sent to our servers, never stored, and never shared. You can decline the permission prompt and continue using the app; you simply won't be able to sort by nearest.
+If you tap "Sort by nearest" on the Locations tab, we ask iOS or Android for your device location so we can sort branches by distance. Your coordinates are used only on your device. They are never sent to our servers, never stored, and never shared. You can decline the permission prompt and continue using the app; you simply won't be able to sort by nearest.
 
 **We do not collect:** contacts, photos, camera, microphone, health, or financial information.
 
@@ -40,9 +40,9 @@ We do not sell your personal information, and we do not use it for advertising.
 
 We share the minimum data needed to run the service, with:
 
-- **Supabase Inc.** — our authentication and database provider.
-- **Sentry** — error and performance monitoring (anonymized).
-- **Resend** — email delivery for verification and password resets.
+- **Supabase Inc.**: our authentication and database provider.
+- **Sentry**: error and performance monitoring (anonymized).
+- **Resend**: email delivery for verification and password resets.
 
 We may disclose information if required by law, court order, or a lawful request from Philippine authorities.
 
@@ -54,12 +54,12 @@ We keep account data for as long as your account is active. When you delete your
 
 Under RA 10173, you have the right to:
 
-- **Access** — see what personal data we hold about you.
-- **Correct** — fix inaccurate data (edit in-app, or email us).
-- **Delete** — remove your account and data. Use Account → Delete account in the app, or email [support@bidawash.com](mailto:support@bidawash.com). See our [account deletion page](/account-deletion) for the full flow.
-- **Object** — object to specific uses of your data.
-- **Portability** — request an export of your data.
-- **File a complaint** — with the National Privacy Commission ([privacy.gov.ph](https://privacy.gov.ph)).
+- **Access**: see what personal data we hold about you.
+- **Correct**: fix inaccurate data (edit in-app, or email us).
+- **Delete**: remove your account and data. Use Account → Delete account in the app, or email [support@bidawash.com](mailto:support@bidawash.com). See our [account deletion page](/account-deletion) for the full flow.
+- **Object**: object to specific uses of your data.
+- **Portability**: request an export of your data.
+- **File a complaint**: with the National Privacy Commission ([privacy.gov.ph](https://privacy.gov.ph)).
 
 ## 6. Security
 

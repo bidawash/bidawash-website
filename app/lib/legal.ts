@@ -20,7 +20,7 @@ export interface LegalDoc {
 
 /**
  * Reads a markdown file from docs/legal and returns its frontmatter plus
- * rendered HTML. The leading `# Title` heading is stripped — the page renders
+ * rendered HTML. The leading `# Title` heading is stripped so the page renders
  * the title from frontmatter so it can sit above the effective/updated dates.
  */
 export async function getLegalDoc(slug: LegalSlug): Promise<LegalDoc> {
