@@ -18,7 +18,11 @@ export default function Pricing() {
           Straightforward pricing. No memberships, no upsells at the bay.
         </p>
 
-        <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div
+          className={`mt-14 grid gap-6 sm:grid-cols-2 ${
+            WASH_PACKAGES.length > 2 ? "lg:grid-cols-3" : "max-w-3xl"
+          }`}
+        >
           {WASH_PACKAGES.map((pkg) => (
             <div
               key={pkg.name}
@@ -28,9 +32,9 @@ export default function Pricing() {
                   : "border-ink-line bg-ink-soft"
               }`}
             >
-              {pkg.featured && (
+              {pkg.badge && (
                 <span className="mb-4 inline-flex w-fit rounded-full bg-brand-red px-3 py-1 text-xs font-bold uppercase tracking-wider text-white">
-                  Most popular
+                  {pkg.badge}
                 </span>
               )}
               <h3 className="text-lg font-semibold text-white">{pkg.name}</h3>

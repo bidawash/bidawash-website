@@ -4,6 +4,7 @@ import { BRANCH } from "../lib/business";
 
 const NAV = [
   { href: "#how-it-works", label: "How it works" },
+  { href: "#pricing", label: "Pricing" },
   { href: "#visit", label: "Visit us" },
 ];
 

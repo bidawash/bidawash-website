@@ -34,15 +34,34 @@ export interface WashPackage {
   price: string;
   blurb: string;
   features: string[];
+  /** Highlights the card. */
   featured?: boolean;
+  /** Optional label on a featured card. Keep it factual. */
+  badge?: string;
 }
 
-/**
- * Wash packages and prices.
- *
- * Intentionally empty: no pricing has been published on any BidaWash channel,
- * and placeholder numbers on a live page would mislead customers. The pricing
- * section renders only once this array has entries, so adding real packages
- * here is the single step needed to turn it on.
- */
-export const WASH_PACKAGES: WashPackage[] = [];
+/** Wash packages and prices, as offered at the Greenhills branch. */
+export const WASH_PACKAGES: WashPackage[] = [
+  {
+    name: "Deluxe Foam Wash",
+    price: "\u20b1320",
+    blurb: "Our standard touchless wash, finished by hand.",
+    features: [
+      "Neutral pH presoak solution",
+      "Shampoo and soap",
+      "Touchless wash, hand-dried finish",
+    ],
+  },
+  {
+    name: "Premium Wax Wash",
+    price: "\u20b1380",
+    blurb: "Everything in the Deluxe Foam Wash, with a wax coat on top.",
+    features: [
+      "Everything in the Deluxe Foam Wash",
+      "Wax coat",
+      "Touchless wash, hand-dried finish",
+    ],
+    featured: true,
+    badge: "With wax",
+  },
+];
